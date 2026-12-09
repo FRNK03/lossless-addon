@@ -95,3 +95,4 @@ The app is plain `Request` to `Response` code in `src/app.ts`. `src/adapters/` h
 No media is stored; the server only resolves metadata and stream URLs. Whoever deploys it is responsible for following local law and the providers' terms. Not affiliated with Qobuz, Monochrome, Instable or any other provider.
 
 Source files and provider implementations by [Silly Kat](https://github.com/KATx-dev). Licensed under [GPL-3.0](LICENSE).
+Personal Cloudflare deployment
