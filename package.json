@@ -6,7 +6,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shivamsingh-07/lossless-addon.git"
+    "url": "https://github.com/FRNK03/lossless-addon"
   },
   "engines": {
     "node": ">=24"
