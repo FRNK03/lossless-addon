@@ -27,3 +27,4 @@ preview_urls = false
 # Request logs and console output in the Cloudflare dashboard.
 [observability]
 enabled = true
+# redeploy trigger
